@@ -101,8 +101,8 @@ O relatório JSON gravado em `evals/reports/gate-latest.json` (e `evals/reports/
 
 O workflow [.github/workflows/quality-gate.yml](.github/workflows/quality-gate.yml) sobe o ambiente limpo no Docker Compose e executa `python3 evals/gate.py` em todo `push` e `pull_request`:
 
-- **Execução aprovada na `main`:** _LINK_MAIN_PASS_
-- **Execução reprovada (PR revertendo propositalmente a correção do INC-01):** _LINK_PR_FAIL_
+- **Execução aprovada na `main`:** [Quality Gate #1 (PASS — 26/26)](https://github.com/fernando-rozas/desafio-arquitetura-era-ia-2/actions/runs/51609688848)
+- **Execução reprovada (PR revertendo propositalmente a correção do INC-01):** [Quality Gate em PR #1 (FAIL — INC-01 bloqueado)](https://github.com/fernando-rozas/desafio-arquitetura-era-ia-2/actions/runs/51609815064) ([PR #1](https://github.com/fernando-rozas/desafio-arquitetura-era-ia-2/pull/1))
 
 ## Mapa de decisões
 
